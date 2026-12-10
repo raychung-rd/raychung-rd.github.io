@@ -45,11 +45,11 @@ I’m inspired by the late, great Kobe Bryant’s Mamba Mentality — his relent
   </div>
   <p class="seeking-notice-text">Currently seeking full-time positions such as Applied Scientist, Research Engineer, or other technical product roles in the following areas:</p>
   <div class="seeking-tags">
-    <span class="seeking-tag">Generative AI</span>
-    <span class="seeking-tag">Human-AI Collaboration</span>
-    <span class="seeking-tag">Responsible AI</span>
     <span class="seeking-tag">Agentic AI</span>
-    <span class="seeking-tag">Health &amp; Social Technologies</span>
+    <span class="seeking-tag">Human–AI Interaction</span>
+    <span class="seeking-tag">Responsible AI</span>
+    <span class="seeking-tag">AI Evaluation</span>
+    <span class="seeking-tag">Health AI</span>
   </div>
 </div>
 
