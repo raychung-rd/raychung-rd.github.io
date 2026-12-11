@@ -4,14 +4,17 @@ title: "About Me"
 seo_title: 'Ray-Yuan "Ray" Chung'
 author_profile: true
 typewriter:
-  - text: "AI Research Engineer"
+  - text: "Human–AI Interaction Researcher"
     color: "#2563EB"
-  - text: "AI Product Lead"
+  - text: "AI Research Engineer"
     color: "#059669"
-  - text: "Registered Dietitian"
-    color: "#7C3AED"
   - text: "UX Researcher"
     color: "#B45309"
+  - text: "Registered Dietitian"
+    color: "#7C3AED"
+  # Muted for now; uncomment to show again
+  # - text: "AI Product Lead"
+  #   color: "#059669"
 redirect_from:
   - /about/
   - /about.html
