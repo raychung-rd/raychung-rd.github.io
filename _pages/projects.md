@@ -5,7 +5,7 @@ permalink: /projects/
 author_profile: true
 ---
 
-Open-source systems, demos, and prototypes from my research and hackathons.
+Open-source systems, demos, and prototypes from research and hackathons.
 
 <div class="projects">
 {% assign items = site.portfolio | sort: 'date' | reverse %}
@@ -21,8 +21,8 @@ Open-source systems, demos, and prototypes from my research and hackathons.
       <h3 class="proj-title">{% if p.github %}<a href="{{ p.github }}" target="_blank" rel="noopener noreferrer">{{ p.title }}</a>{% else %}{{ p.title }}{% endif %}</h3>
       {% if p.event %}<p class="proj-event">{{ p.event }}</p>{% endif %}
       {% if p.tags %}<div class="proj-tags">{% for t in p.tags %}<span class="proj-tag">{{ t }}</span>{% endfor %}</div>{% endif %}
-      <p class="proj-desc">{{ p.description }}</p>
       <div class="proj-links">
+        {% if p.description %}<button class="proj-desc-btn" onclick="toggleDesc('{{ slug }}', this)">description ▾</button>{% endif %}
         {% if p.github %}<a href="{{ p.github }}" class="proj-chip" target="_blank" rel="noopener noreferrer">[GitHub]</a>{% endif %}
         {% if p.youtube_id and p.youtube_id != "" %}
           <button class="proj-video-btn" onclick="toggleVideo('{{ slug }}', this)">demo video ▾</button>
@@ -30,6 +30,7 @@ Open-source systems, demos, and prototypes from my research and hackathons.
           <span class="proj-chip proj-chip--soon">Demo video coming soon</span>
         {% endif %}
       </div>
+      {% if p.description %}<div id="desc-{{ slug }}" class="proj-desc">{{ p.description }}</div>{% endif %}
       {% if p.youtube_id and p.youtube_id != "" %}
       <div id="video-{{ slug }}" class="proj-video" data-src="https://www.youtube-nocookie.com/embed/{{ p.youtube_id }}"></div>
       {% endif %}
@@ -60,9 +61,11 @@ Open-source systems, demos, and prototypes from my research and hackathons.
 .projects .proj-event { color: #64748B; font-size: 16px; margin: 0 0 4px; }
 .proj-tags { display: flex; flex-wrap: wrap; gap: 5px; margin: 2px 0 6px; }
 .proj-tag { display: inline-block; color: #64748B; padding: 2px 8px; border-radius: 4px; font-size: 13px; font-weight: 500; border: 1px solid #CBD5E1; }
-.projects .proj-desc { color: #334155; font-size: 16px; line-height: 1.55; margin: 0 0 8px; }
+.proj-desc { display: none; margin-top: 10px; padding: 12px 14px; background: #F8FAFC; border-left: 3px solid #7C3AED; border-radius: 0 6px 6px 0; font-size: 0.88em; color: #334155; line-height: 1.6; }
+.proj-desc-btn { color: #7C3AED; background: #F5F3FF; border: 1px solid #DDD6FE; cursor: pointer; }
+.proj-desc-btn:hover { background: #7C3AED; color: #fff; border-color: #7C3AED; }
 .proj-links { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
-.proj-chip, .proj-video-btn { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 4px; font-size: 14px; font-weight: 500; line-height: 1.5; font-family: inherit; text-decoration: none !important; transition: all 0.15s; }
+.proj-chip, .proj-video-btn, .proj-desc-btn { display: inline-flex; align-items: center; padding: 3px 10px; border-radius: 4px; font-size: 14px; font-weight: 500; line-height: 1.5; font-family: inherit; text-decoration: none !important; transition: all 0.15s; }
 .proj-chip { color: #2563EB; background: #EFF6FF; border: 1px solid #BFDBFE; }
 a.proj-chip:hover { background: #2563EB; color: #fff !important; border-color: #2563EB; }
 .proj-chip--soon { color: #94A3B8; background: #F8FAFC; border: 1px dashed #CBD5E1; cursor: default; }
@@ -83,6 +86,12 @@ a.proj-chip:hover { background: #2563EB; color: #fff !important; border-color: #
 </style>
 
 <script>
+function toggleDesc(slug, btn) {
+  var el = document.getElementById('desc-' + slug);
+  var open = el.style.display === 'block';
+  el.style.display = open ? 'none' : 'block';
+  btn.textContent = open ? 'description ▾' : 'description ▴';
+}
 function toggleVideo(slug, btn) {
   var el = document.getElementById('video-' + slug);
   var open = el.style.display === 'block';
