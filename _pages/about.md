@@ -35,11 +35,11 @@ body:has(.seeking-notice) .page__content {
 }
 </style>
 
-I earned my master’s at the University of Michigan and worked as a dietitian, research scientist, and AI research engineer at tech companies, including Impossible Foods, Unita Health AI, and Dexcom. I combined my clinical background with AI/ML and user research methods to build products that tackle real-world challenges for clinicians and health consumers.
+I earned my master’s at the University of Michigan and worked as a dietitian, research scientist, and AI research engineer at tech companies, including Impossible Foods, Unita Health AI, and Dexcom. I combined my clinical background with AI/ML and user research methods to build products that tackle real-world challenges for clinicians and health consumers. If my work resonates with you, let’s connect!
 
-I’m inspired by the late, great Kobe Bryant’s Mamba Mentality — his relentless commitment to inspiring others through his passion and knowledge. Outside of research, I enjoy traveling, basketball, and golf. If my work resonates with you, let’s connect!
+<!-- I’m inspired by the late, great Kobe Bryant’s Mamba Mentality — his relentless commitment to inspiring others through his passion and knowledge. Outside of research, I enjoy traveling, basketball, and golf. If my work resonates with you, let’s connect! -->
 
-<span style="color: #00274c;">Go Blue!</span> <span style="color: #32006e;">Go Dawgs!</span>
+<!-- <span style="color: #00274c;">Go Blue!</span> <span style="color: #32006e;">Go Dawgs!</span> -->
 
 <div class="seeking-notice">
   <div class="seeking-notice-top">
